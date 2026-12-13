@@ -1,3 +1,5 @@
+![Kazis-Agents-Army — project banner](assets/banner.svg)
+
 # Kazi's Agents Army v2
 
 > 10 ultra-agents. Every capability from 700+ agents, 860+ skills, and 11 platforms — deep-scanned, researched, and upgraded into one elite force with 2026 industry intelligence.
